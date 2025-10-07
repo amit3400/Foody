@@ -8,6 +8,7 @@ import {
   FaLinkedinIn,
   FaInstagram,
   FaPinterestP
+
 } from 'react-icons/fa';
 
 export default function Footer() {
