@@ -1,0 +1,23 @@
+/* sliderStyles.css */
+
+.slick-dots {
+  bottom: -40px;
+  display: flex !important;
+  justify-content: flex-start;
+  padding-left: 1rem;
+}
+
+.slick-dots li {
+  margin: 0 4px;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+  color: white;
+  opacity: 0.4;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #facc15; /* Yellow-400 */
+  opacity: 1;
+}
